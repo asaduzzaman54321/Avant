@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AVANT — Category</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<style>
+  .page-head{padding:50px 40px 24px;text-align:center}
+  .page-head span{color:var(--accent);letter-spacing:8px;font-size:11px;text-transform:uppercase}
+  .page-head h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,7vw,80px);letter-spacing:3px;margin-top:8px}
+  .page-head p{color:var(--muted);margin-top:10px;font-size:14px}
+  .video-banner{max-width:1100px;margin:24px auto;border:1px solid var(--line);position:relative;
+    box-shadow:0 0 60px -20px color-mix(in srgb,var(--accent) 50%,transparent)}
+  .video-banner video{width:100%;display:block}
+  .video-banner::before{content:"● CATEGORY FILM";position:absolute;top:12px;left:12px;font-size:10px;letter-spacing:4px;color:var(--accent-soft);z-index:2}
+  .toolbar{max-width:1500px;margin:30px auto 0;padding:0 32px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .toolbar input,.toolbar select{background:var(--panel);border:1px solid var(--line);color:var(--text);
+    padding:12px 16px;font-size:13px;border-radius:var(--radius);font-family:inherit;outline:none;letter-spacing:1px}
+  .toolbar input{flex:1;min-width:220px}
+  .toolbar input:focus,.toolbar select:focus{border-color:var(--accent)}
+  .toolbar .count{color:var(--muted);font-size:12px;letter-spacing:2px;margin-left:auto}
+  .grid{max-width:1500px;margin:24px auto 80px;padding:0 32px;
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+  .empty{text-align:center;color:var(--muted);padding:60px 20px;font-size:14px;letter-spacing:2px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);padding:0 16px}.page-head{padding:34px 16px 16px}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <a href="index.html" class="logo"><img src="assets/logo.svg" alt="AVANT"></a>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#categories">Categories</a></li>
+    <li><a href="cart.html" class="cart-btn">Cart <span class="count">0</span></a></li>
+  </ul></nav>
+</header>
+
+<div class="page-head">
+  <span>Category</span>
+  <h1 id="catTitle">LOADING…</h1>
+  <p id="catSub">50 curated products · cinematic presentation</p>
+</div>
+
+<div class="video-banner">
+  <video controls poster="https://picsum.photos/seed/catfilm/1100/620">
+    <source id="catVideo" src="https://cdn.coverr.co/videos/coverr-a-fashion-shoot-1573/1080p.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="toolbar">
+  <input id="q" type="text" placeholder="Search products…" />
+  <select id="catFilter">
+    <option value="">All Categories</option>
+    <option value="cloths">Cloths Items</option>
+    <option value="electronics">Electronics & Gadgets</option>
+    <option value="homeappliance">Home Appliance</option>
+    <option value="circuit">Circuit Board</option>
+    <option value="mobilelaptop">Mobile & Laptop</option>
+    <option value="beauty">Beauty & Fashion</option>
+    <option value="toys">Toys</option>
+    <option value="ornaments">Ornaments</option>
+    <option value="food">Food & Beverage</option>
+  </select>
+  <select id="priceFilter">
+    <option value="">Any Price</option>
+    <option value="0-50">$0 – $50</option>
+    <option value="50-100">$50 – $100</option>
+    <option value="100-200">$100 – $200</option>
+    <option value="200-9999">$200+</option>
+  </select>
+  <select id="sort">
+    <option value="default">Sort: Featured</option>
+    <option value="price-asc">Price: Low → High</option>
+    <option value="price-desc">Price: High → Low</option>
+    <option value="name-asc">Name: A → Z</option>
+    <option value="name-desc">Name: Z → A</option>
+  </select>
+  <span class="count" id="resultCount"></span>
+</div>
+
+<div class="grid" id="productGrid"></div>
+
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand"><img src="assets/logo.svg" alt="AVANT"><p>AVANT — cinematic multi-category marketplace.</p></div>
+    <div class="foot-col"><h5>Categories</h5>
+      <a href="category.html?cat=cloths">Cloths Items</a><a href="category.html?cat=electronics">Electronics & Gadgets</a>
+      <a href="category.html?cat=homeappliance">Home Appliance</a><a href="category.html?cat=circuit">Circuit Board</a></div>
+    <div class="foot-col"><h5>More</h5>
+      <a href="category.html?cat=mobilelaptop">Mobile & Laptop</a><a href="category.html?cat=beauty">Beauty & Fashion</a>
+      <a href="category.html?cat=toys">Toys</a><a href="category.html?cat=ornaments">Ornaments</a></div>
+    <div class="foot-col"><h5>Company</h5><a href="#">About</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+    <div class="foot-col"><h5>Follow</h5><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">TikTok</a><a href="#">X / Twitter</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 AVANT</span><span>ALL CATEGORIES · 400 PRODUCTS</span></div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/category.js"></script>
+</body>
+</html>

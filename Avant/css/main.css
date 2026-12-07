@@ -1,0 +1,86 @@
+:root{
+  --bg:#05060a; --panel:#0c0e14; --text:#e9e9ef; --muted:#8a8f9c;
+  --line:rgba(212,175,55,.25);
+  --accent:#d4af37; --accent-soft:#f2d98a;
+  --radius:2px;
+}
+body[data-brand="crimson"]{--accent:#e63946;--accent-soft:#ff8b95;--line:rgba(230,57,70,.28)}
+body[data-brand="teal"]   {--accent:#22d3ee;--accent-soft:#a5f3fc;--line:rgba(34,211,238,.28)}
+body[data-brand="emerald"]{--accent:#10b981;--accent-soft:#6ee7b7;--line:rgba(16,185,129,.28)}
+body[data-brand="violet"] {--accent:#a855f7;--accent-soft:#d8b4fe;--line:rgba(168,85,247,.28)}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
+body::before,body::after{content:"";position:fixed;left:0;right:0;height:24px;background:#000;z-index:9999;pointer-events:none}
+body::before{top:0} body::after{bottom:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+.grain{position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+header{position:sticky;top:24px;z-index:1000;display:flex;justify-content:space-between;align-items:center;
+  padding:14px 40px;background:rgba(5,6,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .logo img{height:44px}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{color:var(--text);text-decoration:none;font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.75;transition:.3s}
+nav a:hover{opacity:1;color:var(--accent-soft)}
+.cart-btn{position:relative;padding:8px 14px;border:1px solid var(--line);border-radius:var(--radius);
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent-soft);text-decoration:none}
+.cart-btn .count{position:absolute;top:-8px;right:-8px;background:var(--accent);color:#000;font-size:10px;
+  font-weight:700;border-radius:50%;width:20px;height:20px;display:grid;place-items:center}
+
+.btn{display:inline-block;padding:14px 34px;border:1px solid var(--accent);color:var(--accent-soft);
+  letter-spacing:4px;font-size:11px;text-transform:uppercase;text-decoration:none;background:transparent;
+  cursor:pointer;transition:.35s;border-radius:var(--radius);font-family:inherit}
+.btn:hover{background:var(--accent);color:#000;box-shadow:0 0 32px color-mix(in srgb, var(--accent) 70%, transparent)}
+.btn-solid{background:var(--accent);color:#000}
+.btn-solid:hover{filter:brightness(1.15)}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+.section-title{text-align:center;margin-bottom:60px}
+.section-title span{color:var(--accent);letter-spacing:8px;font-size:11px;text-transform:uppercase}
+.section-title h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,6vw,68px);letter-spacing:3px;margin-top:10px}
+.divider{width:80px;height:1px;background:var(--accent);margin:20px auto 0;box-shadow:0 0 16px var(--accent)}
+
+.product{background:linear-gradient(180deg,var(--panel),#080a10);border:1px solid var(--line);overflow:hidden;
+  position:relative;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;cursor:pointer;border-radius:var(--radius)}
+.product:hover{transform:translateY(-6px);box-shadow:0 24px 50px -18px color-mix(in srgb,var(--accent) 55%,transparent)}
+.product .thumb{position:relative;overflow:hidden;aspect-ratio:1/1;background:#000}
+.product img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .5s;filter:brightness(.88) contrast(1.05)}
+.product:hover img{transform:scale(1.1);filter:brightness(1) contrast(1.1)}
+.product .badge{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.8);border:1px solid var(--accent);
+  color:var(--accent-soft);font-size:9px;letter-spacing:2px;padding:4px 8px;text-transform:uppercase;border-radius:var(--radius)}
+.product .info{padding:14px}
+.product .info h4{font-size:13px;font-weight:600;letter-spacing:.4px;line-height:1.35}
+.product .info p{color:var(--muted);font-size:11px;margin-top:6px;letter-spacing:1px}
+.product .price{margin-top:8px;color:var(--accent-soft);font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px}
+.product .price small{color:var(--muted);font-family:'Inter';font-size:10px;text-decoration:line-through;margin-left:8px}
+.product .add{width:100%;padding:10px;background:transparent;border:none;border-top:1px solid var(--line);
+  color:var(--accent-soft);letter-spacing:3px;font-size:10px;text-transform:uppercase;cursor:pointer;transition:.3s;font-family:inherit}
+.product .add:hover{background:var(--accent);color:#000}
+
+footer{background:#020306;border-top:1px solid var(--line);padding:70px 40px 30px;margin-top:80px}
+.foot-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:2fr repeat(4,1fr);gap:36px}
+.foot-brand img{height:44px;margin-bottom:14px}
+.foot-brand p{color:var(--muted);font-size:12px;line-height:1.8}
+.foot-col h5{color:var(--accent);font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+.foot-col a{display:block;color:var(--muted);text-decoration:none;font-size:12px;margin-bottom:8px;transition:.3s}
+.foot-col a:hover{color:var(--accent-soft);transform:translateX(3px)}
+.foot-bottom{max-width:1400px;margin:40px auto 0;padding-top:20px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:2px;flex-wrap:wrap;gap:10px}
+
+.toast{position:fixed;bottom:40px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--accent);color:#000;
+  padding:14px 28px;letter-spacing:3px;font-size:11px;text-transform:uppercase;border-radius:var(--radius);z-index:99999;
+  transition:transform .4s ease;font-weight:600}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+@media(max-width:900px){
+  header{padding:12px 18px}
+  nav ul{gap:14px} nav a{font-size:10px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  footer{padding:50px 20px 24px}
+}

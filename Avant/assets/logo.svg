@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2d98a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7a6320"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g filter="url(#glow)">
+    <circle cx="44" cy="40" r="26" fill="none" stroke="url(#gold)" stroke-width="3"/>
+    <circle cx="44" cy="40" r="6" fill="url(#gold)"/>
+    <circle cx="44" cy="22" r="5" fill="url(#gold)"/>
+    <circle cx="44" cy="58" r="5" fill="url(#gold)"/>
+    <circle cx="26" cy="40" r="5" fill="url(#gold)"/>
+    <circle cx="62" cy="40" r="5" fill="url(#gold)"/>
+  </g>
+  <text x="86" y="50" font-family="Bebas Neue, Arial Black, sans-serif" font-size="42" letter-spacing="8" fill="url(#gold)" filter="url(#glow)">AVANT</text>
+  <text x="88" y="66" font-family="Inter, sans-serif" font-size="9" letter-spacing="7" fill="#8a8f9c">THE CINEMATIC MARKETPLACE</text>
+</svg>

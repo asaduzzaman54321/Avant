@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "id": "p-1796504956527",
+      "cat": "electronics",
+      "name": "DRONE ",
+      "desc": "",
+      "price": 100,
+      "old_price": 150,
+      "img": "/uploads/1796504956134-Capture.PNG",
+      "video": "",
+      "badge": "",
+      "old": 150,
+      "createdAt": "2026-12-05T21:09:16.527Z"
+    },
+    {
+      "id": "p-1796505388397",
+      "cat": "electronics",
+      "name": "HEADPHONE",
+      "desc": "",
+      "price": 100,
+      "old_price": 170,
+      "img": "/uploads/1796505387974-Capture.PNG",
+      "video": "",
+      "badge": "",
+      "old": 170,
+      "createdAt": "2026-12-05T21:16:28.397Z"
+    }
+  ],
+  "orders": []
+}

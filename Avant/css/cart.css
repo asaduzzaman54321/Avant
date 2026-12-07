@@ -1,0 +1,23 @@
+.cart-layout{max-width:1300px;margin:20px auto 80px;padding:0 32px;display:grid;grid-template-columns:1fr 380px;gap:32px}
+@media(max-width:900px){.cart-layout{grid-template-columns:1fr;padding:0 16px}}
+.cart-items{display:flex;flex-direction:column;gap:14px}
+.cart-row{display:grid;grid-template-columns:100px 1fr auto;gap:16px;background:var(--panel);
+  border:1px solid var(--line);padding:14px;align-items:center;border-radius:var(--radius)}
+.cart-row img{width:100px;height:100px;object-fit:cover;border:1px solid var(--line)}
+.cart-row h4{font-size:14px;letter-spacing:.4px}
+.cart-row .cat{color:var(--muted);font-size:11px;letter-spacing:2px;margin-top:4px;text-transform:uppercase}
+.cart-row .pr{color:var(--accent-soft);font-family:'Bebas Neue',sans-serif;font-size:22px;margin-top:8px;letter-spacing:1px}
+.cart-row .qty{display:flex;align-items:center;border:1px solid var(--line);width:fit-content;margin-top:8px}
+.cart-row .qty button{background:transparent;border:none;color:var(--accent-soft);width:32px;height:32px;cursor:pointer}
+.cart-row .qty span{width:40px;text-align:center;font-size:13px}
+.cart-row .rm{background:transparent;border:none;color:var(--muted);font-size:11px;letter-spacing:2px;cursor:pointer;margin-top:8px;text-transform:uppercase}
+.cart-row .rm:hover{color:#e63946}
+.summary{background:var(--panel);border:1px solid var(--line);padding:26px;height:fit-content;position:sticky;top:110px;border-radius:var(--radius)}
+.summary h3{font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:26px;margin-bottom:18px}
+.summary .line{display:flex;justify-content:space-between;font-size:13px;margin-bottom:12px;color:var(--muted);letter-spacing:1px}
+.summary .line b{color:var(--text)}
+.summary .total{display:flex;justify-content:space-between;font-family:'Bebas Neue',sans-serif;font-size:28px;
+  color:var(--accent-soft);border-top:1px solid var(--line);margin-top:14px;padding-top:16px;letter-spacing:2px}
+.summary .btn{width:100%;margin-top:20px;text-align:center}
+.empty-cart{text-align:center;padding:60px 20px;color:var(--muted);grid-column:1/-1;letter-spacing:2px}
+.empty-cart a{color:var(--accent-soft);text-decoration:none;border-bottom:1px solid var(--accent)}

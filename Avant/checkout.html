@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AVANT — Checkout</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/cart.css">
+<style>
+  .checkout{max-width:1300px;margin:20px auto 80px;padding:0 32px;display:grid;grid-template-columns:1fr 380px;gap:32px}
+  @media(max-width:900px){.checkout{grid-template-columns:1fr;padding:0 16px}}
+  .form-panel{background:var(--panel);border:1px solid var(--line);padding:30px;border-radius:var(--radius)}
+  .form-panel h3{font-family:'Bebas Neue',sans-serif;letter-spacing:3px;font-size:24px;margin-bottom:18px}
+  .form-panel h3:not(:first-child){margin-top:32px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;background:#080a10;border:1px solid var(--line);color:var(--text);
+    padding:12px 14px;font-size:13px;border-radius:var(--radius);font-family:inherit;outline:none;letter-spacing:.5px}
+  .field input:focus{border-color:var(--accent)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <a href="index.html" class="logo"><img src="assets/logo.svg" alt="AVANT"></a>
+  <nav><ul>
+    <li><a href="cart.html">← Cart</a></li>
+    <li><a href="cart.html" class="cart-btn">Cart <span class="count">0</span></a></li>
+  </ul></nav>
+</header>
+<section style="padding:50px 32px 24px;text-align:center">
+  <div class="section-title" style="margin-bottom:0">
+    <span>Final Act</span><h2>Checkout</h2><div class="divider"></div>
+  </div>
+</section>
+<div id="checkoutRoot"></div>
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand"><img src="assets/logo.svg" alt="AVANT"><p>AVANT — cinematic multi-category marketplace.</p></div>
+    <div class="foot-col"><h5>Categories</h5>
+      <a href="category.html?cat=cloths">Cloths Items</a><a href="category.html?cat=electronics">Electronics</a>
+      <a href="category.html?cat=homeappliance">Home Appliance</a><a href="category.html?cat=circuit">Circuit Board</a></div>
+    <div class="foot-col"><h5>More</h5>
+      <a href="category.html?cat=mobilelaptop">Mobile & Laptop</a><a href="category.html?cat=beauty">Beauty & Fashion</a>
+      <a href="category.html?cat=toys">Toys</a><a href="category.html?cat=ornaments">Ornaments</a></div>
+    <div class="foot-col"><h5>Company</h5><a href="#">About</a><a href="#">Contact</a></div>
+    <div class="foot-col"><h5>Follow</h5><a href="#">Instagram</a><a href="#">YouTube</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 AVANT</span><span>CHECKOUT</span></div>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
